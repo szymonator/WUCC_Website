@@ -52,6 +52,7 @@
   font-weight: 500;
   padding: 15px 18px !important;
   text-transform: capitalize;
+  white-space: nowrap;
   transition: all 0.3s ease;
   display: block;
 }
@@ -227,7 +228,28 @@
   .site-header .navbar-nav {
     margin-left: auto !important;
     margin-right: auto !important;
-    transform: translateX(-40px);
+  }
+}
+
+/* Compact desktop spacing for 992px–1199px so logo, nav links, and right logos never crowd or overlap */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .site-header .navbar-brand img {
+    height: 52px;
+  }
+
+  .site-header .navbar-nav .nav-link {
+    padding: 15px 12px !important;
+  }
+
+  .header-logos {
+    gap: 14px;
+    margin-left: 10px;
+  }
+
+  .header-su-logo,
+  .header-logos .social-logo-link img,
+  .header-logos .social-logo-link svg {
+    height: 30px;
   }
 }
 
